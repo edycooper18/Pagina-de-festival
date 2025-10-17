@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matsuri - Festival Cultural Japonês</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <!-- Cabeçalho com Navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo"><i class="fas fa-music"></i>Matsuri</a>
+                <ul class="nav-links">
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#attractions">Atrações</a></li>
+                    <li><a href="#schedule">Programação</a></li>
+                    <li><a href="#tickets">Ingressos</a></li>
+                    <li><a href="#location">Localização</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="date-badge">15 a 18 de Maio de 2024</div>
+            <h1>Festival Cultural Matsuri</h1>
+            <p>Uma celebração da cultura japonesa com música tradicional, gastronomia típica e performances culturais em um evento inesquecível</p>
+            <a href="#tickets" class="btn">Garanta seu Ingresso</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre o Festival</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Um evento para todos os sentidos</h3>
+                    <p>O Festival Cultural Matsuri chega à sua 5ª edição celebrando a rica cultura japonesa. Durante quatro dias, o parque se transforma em um palco de tradições milenares, com taiko, cerimônias do chá, artes marciais, gastronomia típica e muito mais.</p>
+                    <p>Nossa missão é promover a cultura nipônica e oferecer um espaço de expressão para artistas e mestres tradicionais, criando uma atmosfera de celebração e descoberta das raízes orientais.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-music"></i>
+                        <h4>3 Palcos</h4>
+                        <p>Performances simultâneas</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-utensils"></i>
+                        <h4>30 Barracas</h4>
+                        <p>Gastronomia japonesa</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-paint-brush"></i>
+                        <h4>50 Artistas</h4>
+                        <p>Artes tradicionais e performances</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-users"></i>
+                        <h4>+80.000 Pessoas</h4>
+                        <p>Expectativa de público</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Atrações (Carrossel) -->
+    <section id="attractions" class="attractions">
+        <div class="container">
+            <div class="section-title">
+                <h2>Principais Atrações</h2>
+            </div>
+            <div class="carousel">
+                <div class="carousel-container">
+                    <!-- Atração 1 -->
+                    <div class="carousel-item">
+                        <img src="https://skeptikai.com/wp-content/uploads/2024/02/taiko-drums.jpg" alt="Taiko Drums" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Taiko Drums</h3>
+                            <p>Grupos de taiko tradicionais se apresentam no palco Sakura com ritmos ancestrais.</p>
+                            <div class="date-badge">16 de Maio, 21h</div>
+                        </div>
+                    </div>
+
+                    <!-- Atração 2 -->
+                    <div class="carousel-item">
+                        <img src="https://img.freepik.com/fotos-premium/uma-cerimonia-tradicional-japonesa-de-cha-conhecida-como-sado-ou-chanoyu-e-uma-forma-ritualistica-de-preparar-e-beber-cha_14117-402733.jpg" alt="Cerimônia do Chá" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Cerimônia do Chá</h3>
+                            <p>Mestres de chadō realizam cerimônias tradicionais com demonstrações ao vivo.</p>
+                            <div class="date-badge">17 de Maio, 15h</div>
+                        </div>
+                    </div>
+
+                    <!-- Atração 3 -->
+                    <div class="carousel-item">
+                        <img src="https://arte.icrewplay.com/wp-content/uploads/2023/11/111_reh_Karatsukunchi-768x512.jpg" alt="Artes Marciais" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Artes Marciais</h3>
+                            <p>Demonstrações de kendo, judô e outras artes marciais tradicionais.</p>
+                            <div class="date-badge">15 a 18 de Maio</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <div class="carousel-btn prev"><i class="fas fa-chevron-left"></i></div>
+                    <div class="carousel-btn next"><i class="fas fa-chevron-right"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Programação -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="section-title">
+                <h2>Programação</h2>
+            </div>
+            <div class="schedule-tabs">
+                <button class="tab-btn active" data-day="day1">Dia 1 (15/05)</button>
+                <button class="tab-btn" data-day="day2">Dia 2 (16/05)</button>
+                <button class="tab-btn" data-day="day3">Dia 3 (17/05)</button>
+                <button class="tab-btn" data-day="day4">Dia 4 (18/05)</button>
+            </div>
+            
+            <div class="tab-content active" id="day1">
+                <div class="schedule-item">
+                    <div class="schedule-time">18:00</div>
+                    <div class="schedule-info">
+                        <h3>Abertura do Festival</h3>
+                        <p>Cerimônia de abertura com taiko e fogos de artifício</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">19:30</div>
+                    <div class="schedule-info">
+                        <h3>Dança Tradicional</h3>
+                        <p>Palco Sakura - Apresentação de bon odori</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">21:00</div>
+                    <div class="schedule-info">
+                        <h3>Mestre de Taiko</h3>
+                        <p>Palco Principal - Performance com mestre convidado</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="day2">
+                <div class="schedule-item">
+                    <div class="schedule-time">16:00</div>
+                    <div class="schedule-info">
+                        <h3>Oficina de Origami</h3>
+                        <p>Espaço Cultural - Oficina aberta ao público</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">19:00</div>
+                    <div class="schedule-info">
+                        <h3>Artes Marciais</h3>
+                        <p>Palco Fuji - Demonstração de kendo</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">22:00</div>
+                    <div class="schedule-info">
+                        <h3>Concerto de Shamisen</h3>
+                        <p>Palco Principal - Música tradicional japonesa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Ingressos -->
+    <section id="tickets" class="tickets">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ingressos</h2>
+            </div>
+            <div class="ticket-cards">
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <h3>Passe Diário</h3>
+                        <div class="ticket-price">R$ 120</div>
+                        <p>Acesso para 1 dia</p>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Acesso a todos os palcos</li>
+                            <li><i class="fas fa-check"></i> Área de alimentação</li>
+                            <li><i class="fas fa-check"></i> Banheiros químicos</li>
+                            <li><i class="fas fa-times"></i> Área VIP</li>
+                            <li><i class="fas fa-times"></i> Estacionamento</li>
+                        </ul>
+                        <a href="#" class="ticket-btn">Comprar Agora</a>
+                    </div>
+                </div>
+                
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <h3>Passe Completo</h3>
+                        <div class="ticket-price">R$ 380</div>
+                        <p>Acesso para 4 dias</p>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Acesso a todos os palcos</li>
+                            <li><i class="fas fa-check"></i> Área de alimentação</li>
+                            <li><i class="fas fa-check"></i> Banheiros exclusivos</li>
+                            <li><i class="fas fa-check"></i> Área VIP</li>
+                            <li><i class="fas fa-times"></i> Estacionamento</li>
+                        </ul>
+                        <a href="#" class="ticket-btn">Comprar Agora</a>
+                    </div>
+                </div>
+                
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <h3>Passe Premium</h3>
+                        <div class="ticket-price">R$ 600</div>
+                        <p>Acesso para 4 dias</p>
+                    </div>
+                    <div class="ticket-body">
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Acesso a todos os palcos</li>
+                            <li><i class="fas fa-check"></i> Área de alimentação premium</li>
+                            <li><i class="fas fa-check"></i> Banheiros exclusivos</li>
+                            <li><i class="fas fa-check"></i> Área VIP com open bar</li>
+                            <li><i class="fas fa-check"></i> Estacionamento incluído</li>
+                        </ul>
+                        <a href="#" class="ticket-btn">Comprar Agora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Localização -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-title">
+                <h2>Localização</h2>
+            </div>
+            <div class="location-content">
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3262.1234567890123!2d135.768029!3d35.011636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34674e0fd77f192f%3A0xf54275d47c665562!2sKinkaku-ji!5e0!3m2!1sen!2sjp!4v1690000000000!5m2!1sen!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                </div>
+                <div class="location-info">
+                    <h3>Parque Maruyama</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Maruyama Park, Kyoto, Japão</p>
+                    <p><i class="fas fa-subway"></i> Estação Kyoto (Linha JR)</p>
+                    <p><i class="fas fa-bus"></i> Linhas: 100, 206, 208</p>
+                    <p><i class="fas fa-car"></i> Estacionamento disponível (vagas limitadas)</p>
+                    <p><i class="fas fa-info-circle"></i> O evento ocorrerá mesmo em caso de chuva. Traga roupas adequadas para o clima!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Matsuri</h3>
+                    <p>O maior festival cultural japonês no mundo, celebrando a tradição e a cultura nipônica.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#attractions">Atrações</a></li>
+                        <li><a href="#schedule">Programação</a></li>
+                        <li><a href="#tickets">Ingressos</a></li>
+                        <li><a href="#location">Localização</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contato@festiva.com</li>
+                        <li><i class="fas fa-phone"></i> (11) 3000-0000</li>
+                        <li><i class="fas fa-map-marker-alt"></i> São Paulo, Brasil</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Inscreva-se para receber novidades sobre o festival:</p>
+                    <form>
+                        <input type="email" placeholder="Seu e-mail" style="padding: 10px; width: 100%; margin: 10px 0; border-radius: 5px; border: none;">
+                        <button type="submit" class="btn" style="padding: 10px; width: 100%;">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Matsuri - Festival Cultural Japonês. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="1.js"></script>
+</body>
+</html>
